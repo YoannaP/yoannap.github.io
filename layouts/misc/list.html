@@ -1,0 +1,19 @@
+{{- define "main" -}}
+{{/* Misc holds living lists (Affirmations, Recipes, Quotes…) that keep growing: no dates, sorted by title. */}}
+<div class="wrapper list-page">
+    <header class="header">
+        <h1 class="header-title center">{{ .Title }}</h1>
+    </header>
+    <main class="page-content" aria-label="Content">
+        {{ .Content }}
+        {{ range .Pages.ByTitle }}
+        <article class="post-item">
+            <h4 class="post-item-title">
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h4>
+            {{ with .Description }}<span class="post-item-meta">{{ . }}</span>{{ end }}
+        </article>
+        {{ end }}
+    </main>
+</div>
+{{- end -}}
