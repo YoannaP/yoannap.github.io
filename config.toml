@@ -51,6 +51,11 @@ googleAnalytics = 'G-XVEX4GZF4S' # G-MEASUREMENT_ID
     name = 'Weekly Readings'
     url = '/weekly-readings/'
     weight = 40
+  [[menu.main]]
+    pageRef="misc"
+    name = 'Misc'
+    url = '/misc/'
+    weight = 50
 
 [params]
   defaultColor = "dark" 
